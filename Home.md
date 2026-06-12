@@ -8,4 +8,6 @@ Documentação do projeto **NeuroGraph** (simulação visual de neurônios).
 
 ## Pesquisa de neurociência
 
-> As páginas de pesquisa aprovadas (anatomia do neurônio, disparo, sinapses, ciclo de vida, etc.) entram aqui conforme forem concluídas nas issues de `documentation`.
+- [Neurônio — Anatomia e Estado de Repouso](Pesquisa-Neuronio-Anatomia-e-Estado-de-Repouso) — o que é um neurônio, suas partes, tipos, o estado de repouso e como tudo isso vira a base da tabela `neurons` (issue #8).
+
+> Demais páginas de pesquisa aprovadas (disparo / potencial de ação, sinapses, ciclo de vida, etc.) entram aqui conforme forem concluídas nas issues de `documentation`.
